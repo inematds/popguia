@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "JPS9kblSTIs",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Pare de pedir e-mail na porta do seu site: conheça a ideia do popguia #shorts",
+   "data": "2026-12-27",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "9gffW1RSqcU",
    "tipo": "explicativo",
    "formato": "16:9",
@@ -9,7 +19,7 @@
    "titulo": "popguia: pare de pedir e-mail antes de ajudar (o plano aberto de um popup que pergunta)",
    "data": "2026-12-25",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   }
  ]
 }
